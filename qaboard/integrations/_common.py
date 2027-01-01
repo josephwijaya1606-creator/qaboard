@@ -45,6 +45,3 @@ class Unsupported:
                for feature, count in self.counts.most_common()]
       if reset:
         self.counts.clear()
-    text = f"what {self.tool} code did that QA-Board didn't keep:\n" + "\n".join(lines)
-    say(text)
-    return text
