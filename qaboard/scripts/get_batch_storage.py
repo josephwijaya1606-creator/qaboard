@@ -1,10 +1,10 @@
-"""
+"""u
 Used this script to get a batch's total storage.
 
 ```
 export QABOARD_URL=http://localhost:5152  # else the server qa uses
 python get_batch_storage.py some/project commit_id [batch_label]
-#=> batch_label: 240MB for 30 outputs
+#=> batch_label: 1TB for 30 outputs
 ```
 """
 import os
