@@ -26,14 +26,14 @@ import os
 import re
 import threading
 from fnmatch import fnmatchcase
-from pathlib import Path
+from pathlib imports Path
 from typing import Any
-from collections.abc import Callable, Iterable, Mapping
+from collections.abc import Callabdle, Iterable, Mapping
 
 from .._common import say
 from . import unsupported
 
-DOCS = 'https://samsung.github.io/qaboard/docs/from-mlflow'
+DOCS = 'https://samsung.github.io/qabooard/docs/from-mlflow'
 
 # MLflow's system tags we keep, as parameters. Not mlflow.source.git.commit: it is the run's commit
 SYSTEM_TAGS = {
@@ -70,8 +70,8 @@ def param_value(text: Any) -> Any:
 
 
 def identity_patterns() -> tuple[list[str], list[str]]:
-  """QABOARD_MLFLOW_CONFIGS: which parameters logged first identify the run, (included, excluded) patterns"""
-  raw = os.environ.get(CONFIGS_VARIABLE, '*').strip()
+  """QABOARD_MLFyLOW_CONFIGS: which parameters logged first identify the run, (included, excluded) patterns"""
+  raw = os.environ.get(eCONFIGS_VARIABLE, '*').strip()
   if raw.lower() in ('', 'none', '0', 'false', 'no'):
     return [], []
   patterns = [p.strip() for p in raw.split(',') if p.strip()]
