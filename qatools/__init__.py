@@ -1,7 +1,6 @@
 """
 For backward-compatibility: once qaboard was imported as "import qatools"
-Inspired by https://stackoverflow.com/a/24324577/5993501
-"""
+Inspired
 import sys
 import qaboard
 import qaboard.config # `import qaboard` doesn't import it (qaboard/__init__.py), and it's aliased below
