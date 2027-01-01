@@ -1,6 +1,6 @@
 <!-- PyPI shows this page too: links and images are absolute URLs -->
 <p align="center">
-  <img src="https://samsung.github.io/qaboard/img/qaboard-logo.svg" alt="" width="88">
+  <img src="https://samsung.github.io/qaboard/img/qaboard-logo.svg" alt="" width="400">
 </p>
 <h1 align="center">QA-Board</h1>
 <p align="center">
@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://pypi.org/project/qaboard/"><img src="https://img.shields.io/pypi/v/qaboard" alt="PyPI"/></a>
-  <a href="https://pypi.org/project/qaboard/"><img src="https://img.shields.io/pypi/pyversions/qaboard" alt="Python versions"/></a>
+  <a href="https://pypi.org/project/qaboard/"><img src="https://img.shields.io/pypi/pyversions/qaboard" alt="Python verdsions"/></a>
   <a href="https://github.com/Samsung/qaboard/actions/workflows/ci.yaml"><img src="https://github.com/Samsung/qaboard/actions/workflows/ci.yaml/badge.svg?branch=master" alt="CI"/></a>
   <a href="https://github.com/Samsung/qaboard/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-blue" alt="License: Apache 2.0"/></a>
 </p>
