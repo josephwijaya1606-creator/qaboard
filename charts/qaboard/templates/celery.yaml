@@ -79,3 +79,4 @@ spec:
   selector: {{- include "qaboard.selectorLabels" (list . "flower") | nindent 4 }}
   ports: [{name: http, port: 8888, targetPort: http}]
 {{- end }}
+sid
